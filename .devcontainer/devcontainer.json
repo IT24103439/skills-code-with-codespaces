@@ -1,0 +1,9 @@
+{
+  "name": "Basic Dev Environment",
+  "image": "mcr.microsoft.com/devcontainers/base:debian"
+}
+
+
+
+git commit -m 'feat: Add codespace configuration'
+git push
